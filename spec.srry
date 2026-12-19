@@ -1,0 +1,121 @@
+// IMSS spec
+
+// Variables
+
+// integers
+int i = 1; // int32
+long q = 1; // int64
+int m = 1u; // unsigned int32
+long n = 1u; // unsigned int64
+
+// floats
+float j = 1.0; // float32
+double d = 1.00; // float64
+
+string o = ""; // string
+char k[] = ''; // char (none or one character is acceptable)
+
+// generic variable
+
+generic l; // this variable type is defaulted as wildcard (?), it knows no type boundary
+
+// boolean
+
+bool g; // starts as ? (expect a boolean value only)
+
+bool u = false; // starts as false
+bool y = true; // starts as true
+
+// operators
+
++ // addition
+- // subtraction
+* // multiply
+/ // divide 
+
+< // less than
+> // more than
+
+<=  // less than equals 
+>= // more than equals
+
+== // compare
+= // assign
+!= // not equals
+
+& // Bitwise AND
+&& // Logical AND
+
+| // Bitwise OR
+|| // Logical OR
+
+! // Prefix: Logical NOT
+~ // Prefix: Bitwise NOT
+
+-> // pointer 
+<- // back pointer 
+
+<+ // shift right
++> // shift left 
+; // statement terminator
+
+// prims 
+true 
+false
+? // wildcard 
+
+// comments
+
+// single line comment
+
+/*
+ this
+ is
+ a 
+ multi
+ line
+ comment
+*/
+
+/**
+ * @explain this an IMSS-Doc comment
+ * @template<? && TemplateName>{/>await $fill => (logic for "fill" to execute)</}.return<ONREF>;
+ */
+
+TemplateName[] => {
+    fill; // this now executes whatever is attached to fill
+};
+
+// functions
+
+method MyFunction() {
+    // named function
+}
+
+myInstanceMethod() {
+    // instance method
+}
+
+// poly statements... get ready...
+
+/Object[/{sys.absinst:=new inst Object}/]: ? == {alignas old object}/; 
+/* What the above poly statement does
+ first it names an object array ([]), and then inside of that array fills it with a system abstract instruction instruction ({}). then uses a wildcard to catch all for the result of the abstint
+ then it asks if it's the value of the old object, the slashs are seperators and are therefore optional
+*/
+
+// poly function statements AAAAAAAAAA....
+
+method MyPolyFunction(generic l = [sys.absinst:=new const array(int = [Object[{sys.inst('jmp')}]]), if (l) {
+    print("wait a moment");
+    return l + array;
+}]) {
+    // do something
+};
+
+// memory
+
+// Garbage collector because manual memory seems just to masochistic
+
+
+
